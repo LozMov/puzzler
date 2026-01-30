@@ -1,4 +1,4 @@
-#include "tango.hpp"
+#include "puzzler/tango.hpp"
 
 int main() {
     using namespace puzzler;
